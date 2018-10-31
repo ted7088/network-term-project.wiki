@@ -1,1 +1,1 @@
-Welcome to the network-term-project wiki!
+EDU C
