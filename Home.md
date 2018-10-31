@@ -58,7 +58,7 @@ Quizzes can be served as subjective or multiple-choices
 ## Progress<br>
 We've just finished specific plan for project
 
-## Roles for member<br><br>
+## Roles for member<br>
 * seong-hun<br>
 Log-in code, Sign-up code
 <br><br>
