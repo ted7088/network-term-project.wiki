@@ -1,29 +1,30 @@
 # C programming program for beginner <br>[EDU - C]
 
 ***
-
+<br><br>
 ## Member
 * Kang Dae-bum (ted3131@naver.com)
 * Mun Seong-hoon (foxtail96@naver.com)
 * Song Seok-hyeon (smreo123@naver.com)
 * Yim Hong-jae (iihhjj2002@naver.com)
-
+<br><br>
 ***
 
-
+<br><br>
 ## Goal
 In an era of increasing software education,<br>
 The need for a simple software training program for beginners has increased.  
-
+<br><br>
 ***
 
 ## Description of project
+<br><br>
 * Teaching phase 
 User can choose the chapter and can be educated
 
 * test phase
 Theory and coding quiz for each chapter is served.
-<br><br><br>
+<br><br>
 ## Contents
 * Log-in, sign-up
 * Choose chapter, check progress
