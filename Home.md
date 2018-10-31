@@ -15,6 +15,8 @@
 In an era of increasing software education,<br>
 The need for a simple software training program for beginners has increased.  
 
+***
+
 ## Description of project
 * Teaching phase 
 User can choose the chapter and can be educated
@@ -22,21 +24,21 @@ User can choose the chapter and can be educated
 * test phase
 Theory and coding quiz for each chapter is served.
 
-***
-
 ## Contents
 * Log-in, sign-up
 * Choose chapter, check progress
 * Lecture
 * Quiz
 
+***
+
 ## Key features
-# 1. learning phase<br><br>
+### 1. learning phase<br><br>
 you can choose which chapter to learn.
 <br>Before we choose chapter, you can check whether we've learned the chapter or not<br>
 You can check how much studied by progress bar
 
-# 2. testing phase <br><br>
+### 2. testing phase <br><br>
 Quizzes can be served for each chapter.<br>
 Quizzes can be theory quiz or coding quiz or both of them<br>
 Quizzes can be served as subjective or multiple-choices
@@ -47,6 +49,8 @@ Quizzes can be served as subjective or multiple-choices
    Make table 'info' ; varchar ID(foreign key from info), int chapter_taken
 3. interlinks DB with Eclipse
 
+***
+
 ## Timeline<br>
 2018 10 31 - Make Wikipage for project
 <br>(to be updated)
@@ -55,14 +59,14 @@ Quizzes can be served as subjective or multiple-choices
 We've just finished specific plan for project
 
 ## Roles for member<br><br>
-# seong-hun<br>
+* seong-hun<br>
 Log-in code, Sign-up code
 <br><br>
-# hong-jae<br>
+* hong-jae<br>
 DB interlinking code, lecture code
 <br><br>
-# seok-hyeon<br>
+* seok-hyeon<br>
 Quiz code
 <br><br>
-# dae-beom
+* dae-beom
 Making education material, Making quiz
