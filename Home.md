@@ -13,6 +13,7 @@ In an era of increasing software education,<br>
 The need for a simple software training program for beginners has increased.  
 
 ***
+
 <br>
 ## Description of project
 * Teaching phase 
@@ -27,6 +28,7 @@ Theory and coding quiz for each chapter is served.
 * Lecture
 * Quiz
 <br><br><br>
+
 ***
 
 ## Key features
