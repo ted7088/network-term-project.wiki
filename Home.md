@@ -14,8 +14,6 @@ The need for a simple software training program for beginners has increased.
 
 ***
 
-<br>
-
 ## Description of project
 * Teaching phase 
 User can choose the chapter and can be educated
@@ -24,12 +22,13 @@ User can choose the chapter and can be educated
 Theory and coding quiz for each chapter is served.
 
 <br>
+
 ## Contents
 * Log-in, sign-up
 * Choose chapter, check progress
 * Lecture
 * Quiz
-<br><br><br>
+<br><br>
 
 ***
 
