@@ -13,14 +13,14 @@ In an era of increasing software education,<br>
 The need for a simple software training program for beginners has increased.  
 
 ***
-<br><br>
+<br>
 ## Description of project
 * Teaching phase 
 User can choose the chapter and can be educated
 
 * test phase
 Theory and coding quiz for each chapter is served.
-<br><br>
+<br>
 ## Contents
 * Log-in, sign-up
 * Choose chapter, check progress
