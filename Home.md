@@ -13,7 +13,7 @@ In an era of increasing software education,<br>
 The need for a simple software training program for beginners has increased.  
 
 ***
-
+<br><br>
 ## Description of project
 * Teaching phase 
 User can choose the chapter and can be educated
@@ -34,7 +34,7 @@ Theory and coding quiz for each chapter is served.
 you can choose which chapter to learn.
 <br>Before we choose chapter, you can check whether we've learned the chapter or not<br>
 You can check how much studied by progress bar
-
+<br>
 ### 2. testing phase <br>
 Quizzes can be served for each chapter.<br>
 Quizzes can be theory quiz or coding quiz or both of them<br>
