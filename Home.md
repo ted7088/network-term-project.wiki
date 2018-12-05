@@ -53,10 +53,23 @@ Quizzes can be served as subjective or multiple-choices
 
 ## Timeline<br>
 2018 10 31 - Make Wikipage for project
-<br>(to be updated)
+<br><br>
+2018 11 20 - Make and implement GUI
+<br><br>
+2018 11 26 - Make Lecture image file
+<br><br>
+2018 12 1 - DB & Eclipse interlocking
+<br><br>
+2018 12 2 - gather each other's works and starts to implement program
+<br>
+implemented Sign up and Login function 
+<br><br>
+2018 12 5 - implemented Lecture function and started to trim the total code 
 <br><br>
 ## Progress<br>
-We've just finished specific plan for project
+we finished to implement log-in, sign-up, lecture
+<br>
+we have to implement quiz and lecture progress status interlock with DB  
 <br><br>
 ## Roles for member<br>
 * seong-hun<br>
