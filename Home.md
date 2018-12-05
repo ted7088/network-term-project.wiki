@@ -60,13 +60,14 @@ We've just finished specific plan for project
 <br><br>
 ## Roles for member<br>
 * seong-hun<br>
-Log-in code, Sign-up code
+DB-Eclipse interlock code, server-client transmission code, Make Quiz file
 <br><br>
 * hong-jae<br>
-DB interlinking code, lecture code
+GUI implementation & GUI interlock 
 <br><br>
 * seok-hyeon<br>
-Quiz code
+interlocks DB & GUI with server-client transmission code & server-client implementation 
+Make lecture file
 <br><br>
 * dae-beom
-Making education material, Making quiz
+Make lecture file
