@@ -66,21 +66,26 @@ implemented Sign up and Login function
 <br><br>
 2018 12 5 - implemented Lecture function and started to trim the total code 
 <br><br>
+2018 12 8 - implemented final demo version of our file
+<br><br>
+2018 12 10 - commented to files
 ## Progress<br>
-we finished to implement log-in, sign-up, lecture
-<br>
-we have to implement quiz and lecture progress status interlock with DB  
+we finished to implement all functions that we need and finished to comment on each class
 <br><br>
 ## Roles for member<br>
 * seong-hun<br>
-DB-Eclipse interlock code, server-client transmission code, Make Quiz file
+DB-Eclipse interlock code, server-client transmission code, Make Quiz file<br>
+(Server, Client, Quiz, DB, Chapter)<br>
 <br><br>
 * hong-jae<br>
-GUI implementation & GUI interlock 
+GUI implementation & GUI interlock <br>
+(Quiz, Chapter, Lecture)<br>
 <br><br>
 * seok-hyeon<br>
-interlocks DB & GUI with server-client transmission code & server-client implementation 
-Make lecture file
+interlocks DB & GUI with server-client transmission code & server-client implementation <br>
+Make lecture file<br>
+(Quiz, Chapter, Lecture, Server, Client)<br>
 <br><br>
 * dae-beom
-Make lecture file
+Make lecture file <br>
+(Lecture)
